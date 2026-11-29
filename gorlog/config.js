@@ -1,7 +1,7 @@
 
 const AUTHOR_INFO = {
     'Gordon Kamer': {
-        'link': 'https://gkamer8.github.io',
+        'link': 'https://g0rdon.com',
         'socials': {'twitter': 'https://x.com/gkamer8'}
     },
     // Add more authors as needed
